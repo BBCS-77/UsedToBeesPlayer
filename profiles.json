@@ -38,6 +38,19 @@
     "profileURL": "https://www.bbcs77.org/classmates/jim-hill/jim-hill-update",
     "aiVideo": "video/JimHill.mp4"
   },
+  {
+    "id": "marktaft",
+    "name": "Mark Taft",
+    "songTitle": "Blinded by the Light",
+    "artist": "Manfred Mann",
+    "year": 1976,
+    "dedicationFile": "audio/dedications/MarkTaft.mp3",
+    "songFile": "audio/songs/Manfred-Mann-Blinded-By-The-Light.mp3",
+    "yearbookPhoto": "photos/yearbook/MarkTaft.jpg",
+    "currentPhoto": "photos/current/MarkTaft.jpg",
+    "profileURL": "https://www.bbcs77.org/classmates/mark-taft/mark-taft-update",
+    "aiVideo": "video/MarkTaft.mp4"
+  },
  {
     "id": "elaineforsyth",
     "name": "Elaine (Forsyth) Bezon",
