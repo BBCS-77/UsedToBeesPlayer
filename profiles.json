@@ -51,6 +51,19 @@
     "profileURL": "https://www.bbcs77.org/classmates/mark-taft/mark-taft-update",
     "aiVideo": "video/MarkTaft.mp4"
   },
+   {
+    "id": "maryquinn",
+    "name": "Mary (Quinn) Barnard",
+    "songTitle": "Sunshine on my Shoulders",
+    "artist": "John Denver",
+    "year": 1971,
+    "dedicationFile": "audio/dedications/MaryQuinn.mp3",
+    "songFile": "audio/songs/John-Denver-Sunshine-On-My-Shoulders.mp3",
+    "yearbookPhoto": "photos/yearbook/MaryQuinn.jpg",
+    "currentPhoto": "photos/current/MaryQuinn.jpg",
+    "profileURL": "https://www.bbcs77.org/classmates/mary-quinn/mary-quinn-update",
+    "aiVideo": "video/MaryQuinn.mp4"
+  },
  {
     "id": "elaineforsyth",
     "name": "Elaine (Forsyth) Bezon",
